@@ -9,4 +9,4 @@ This code is specifically designed to run on RU-COOL's fileserver under the glid
 ## Contents
 
 - [Scripts](https://github.com/rucool/rugliderqc/wiki/Scripts)
-- Config Files
+- [Config Files](https://github.com/rucool/rugliderqc/wiki/Config-Files)
