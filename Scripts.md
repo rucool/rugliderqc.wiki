@@ -1,5 +1,8 @@
 Usage and description of scripts.
 
+- [Background and Usage](#background-and-usage)
+- [Script descriptions](#script-descriptions)
+
 ## Background and Usage
 
 Profile-based glider NetCDF files for each deployment are generated and written to:
@@ -23,3 +26,18 @@ where they are shared via [ERDDAP](http://slocum-data.marine.rutgers.edu/erddap/
 To run all of the [QC scripts](https://github.com/rucool/rugliderqc/tree/master/scripts), you can use the wrapper script:
 
 `python run_glider_qc.py glider-YYYYmmddTHHMM`
+
+The default is to run the QC on realtime datasets (--mode rt). To run the QC on delayed-mode datasets, use the option --mode delayed:
+
+`python run_glider_qc.py glider-YYYYmmddTHHMM --mode delayed`
+
+## Script Descriptions
+
+The wrapper script [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/master/run_glider_qc.py) will run the QC tests listed below in consecutive order and output a log file in:
+
+    /home/coolgroup/slocum/deployments/YYYY/DEPLOYMENT_NAME/proc-logs
+
+Individual tests for a specific deployment can be turned off by changing __*True*__ to __*False*__ in the [qctests.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/deployment_specific/qctests.yml) config file located here:
+
+    /home/coolgroup/slocum/deployments/YYYY/DEPLOYMENT_NAME/config/qc
+
