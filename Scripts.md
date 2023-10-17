@@ -1,6 +1,6 @@
 Usage and description of scripts.
 
-## Usage
+## Background and Usage
 
 Profile-based glider NetCDF files for each deployment are generated and written to:
 
@@ -14,8 +14,12 @@ and
 
     MODE is rt (realtime) or delayed
 
-QC is then applied to the files in that location, then the files are moved up one directory to:
+QC is then run on the files in that location, then the files are moved up one directory to:
 
     /home/coolgroup/slocum/deployments/YYYY/DEPLOYMENT_NAME/data/out/nc/sci-profile/MODE
 
 where they are shared via [ERDDAP](http://slocum-data.marine.rutgers.edu/erddap/index.html).
+
+To run all of the [QC scripts](https://github.com/rucool/rugliderqc/tree/master/scripts), you can use the wrapper script:
+
+`python run_glider_qc.py glider-YYYYmmddTHHMM`
