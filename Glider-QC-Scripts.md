@@ -54,7 +54,7 @@ The wrapper script [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/
 
 5. [ctd_hysteresis_test.py](https://github.com/rucool/rugliderqc/blob/master/scripts/ctd_hysteresis_test.py): Flags CTD profile pairs (using conductivity and temperature) that are severely lagged, which can be an indication of CTD pump issues. Checks for lagged profile pairs by comparing the area between two curves on a down-up profile pair with defined thresholds.
 
-5. [summarize_qartod_flags.py](https://github.com/rucool/rugliderqc/blob/master/scripts/summarize_qartod_flags.py): Adds a summary QARTOD QC variable for each sensor which is the highest QARTOD flag value, excluding 2/not evaluated. This summary excludes the climatology test.
+5. [summarize_qartod_flags.py](https://github.com/rucool/rugliderqc/blob/master/scripts/summarize_qartod_flags.py): Adds a summary QARTOD QC variable for each sensor which is the highest QARTOD flag value, excluding 2/not evaluated. This summary excludes the QARTOD climatology test, as well as non-QARTOD tests such as the [CTD hysteresis test](https://github.com/rucool/rugliderqc/blob/master/scripts/ctd_hysteresis_test.py).
 
 6. [time_shift.py](https://github.com/rucool/rugliderqc/blob/master/scripts/time_shift.py): Calculates and applies optimal time shifts by glider segment for variables defined in the [time_shift.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/deployment_specific/time_shift.yml) config file for each deployment. This is important for sensors that can have significant sampling time lags (e.g. Dissolved Oxygen and pH).
 
