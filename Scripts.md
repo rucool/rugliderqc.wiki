@@ -11,6 +11,7 @@ This code is designed to run on a fileserver with the following directory struct
 
 where DEPLOYMENT_NAME is GLIDER-YYYYmmddTHHMM (e.g. ru34-20230920T1506)
 
+```bash
 ├── config
 │   ├── qc
 │   └── sci-profile
@@ -23,6 +24,7 @@ where DEPLOYMENT_NAME is GLIDER-YYYYmmddTHHMM (e.g. ru34-20230920T1506)
 │               └── rt
 │                   └── qc_queue
 └── proc-logs
+```
 
 Native glider data files are processed to profile-based NetCDF files using the [gncutils package](https://github.com/kerfoot/gncutils) and are written to the appropriate ../qc_queue directory. The QC code is then run on the files in that directory using the wrapper script:
 
