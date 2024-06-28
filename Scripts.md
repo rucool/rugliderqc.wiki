@@ -40,7 +40,7 @@ The default is to run the QC on realtime datasets (--mode rt). To run the QC on 
 
 	$HOME/qc/config/
 
-All of the configuration files can be modified by the user as necessary to work for different glider datasets and regions, and detailed descriptions of each config file can be found on the [Config-Files page](https://github.com/rucool/rugliderqc/wiki/Config-Files).
+All of the configuration files can be modified by the user as necessary to work for different glider datasets and regions, and detailed descriptions of each config file can be found on the [Config Files page](https://github.com/rucool/rugliderqc/wiki/Config-Files).
 
 ## Script Descriptions
 
