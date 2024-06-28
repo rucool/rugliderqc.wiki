@@ -48,9 +48,9 @@ The wrapper script [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/
 
 1. [check_science_variables.py](https://github.com/rucool/rugliderqc/blob/master/scripts/check_science_variables.py): Checks NetCDF files for science variables listed in the (science\_variables.txt)[https://github.com/rucool/rugliderqc/blob/master/example_configs/science_variables.txt] configuration file, and appends ".nosci" to the filename if the NetCDF file doesn't contain any of the possible science variables. Also converts CTD science variables to fill values if conductivity and temperature are both 0.000, and dissolved oxygen science variables to fill values if oxygen\_concentration and optode\_water\_temperature are both 0.000. This script requires the following config files to be placed in $HOME/qc/config/:
 
-	(science\_variables.txt)[https://github.com/rucool/rugliderqc/blob/master/example_configs/science_variables.txt]
-	(ctd\_variables.yml)[https://github.com/rucool/rugliderqc/blob/master/example_configs/ctd_variables.yml]
-	(oxygen\_variables.yml)[https://github.com/rucool/rugliderqc/blob/master/example_configs/oxygen_variables.yml]
+	[science\_variables.txt](https://github.com/rucool/rugliderqc/blob/master/example_configs/science_variables.txt)
+	[ctd\_variables.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/ctd_variables.yml)
+	[oxygen\_variables.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/oxygen_variables.yml)
 
 2. [check_duplicate_timestamps.py](https://github.com/rucool/rugliderqc/blob/master/scripts/check_duplicate_timestamps.py): Checks two consecutive NetCDF files for duplicated timestamps and appends ".duplicate" to the filename of the NetCDF file that is a duplicate of all or part of another file. This test will not catch two consecutive files with partially-overlapping timestamps; timestamps in one file must be fully contained in part or all of the comparison file.
 
