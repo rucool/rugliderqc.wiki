@@ -80,8 +80,8 @@ The wrapper script [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/
 8. [move_nc_files.py](https://github.com/rucool/rugliderqc/blob/master/scripts/move_nc_files.py): Once all QC has been applied, moves the NetCDF files up a directory to be shared via [ERDDAP](http://slocum-data.marine.rutgers.edu/erddap/index.html).
 
 
-If running the full QC routine using the [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/master/run_glider_qc.py) wrapper script, individual tests for a specific deployment can be turned off by changing __*True*__ to __*False*__ in the [qctests.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/deployment_specific/qctests.yml) config file located here:
+If running the full QC routine using the [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/master/run_glider_qc.py) wrapper script, individual tests for a specific deployment can be turned off by changing __*True*__ to __*False*__ in the [qctests.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/deployment_specific/qctests.yml) config file that should be placed here:
 
-    $HOME/deployments/YYYY/DEPLOYMENT_NAME//config/qc
+    $HOME/deployments/YYYY/DEPLOYMENT_NAME/config/qc
 
 Alternatively, each [QC script](https://github.com/rucool/rugliderqc/tree/master/scripts) can be run individually instead of running everything in the [run_glider_qc.py](https://github.com/rucool/rugliderqc/blob/master/run_glider_qc.py) wrapper script.
