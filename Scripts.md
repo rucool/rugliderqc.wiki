@@ -36,7 +36,7 @@ The default is to run the QC on realtime datasets (--mode rt). To run the QC on 
 
 `python run_glider_qc.py glider-YYYYmmddTHHMM --mode delayed`
 
-[Deployment-specific configuration files](https://github.com/rucool/rugliderqc/tree/master/example_configs/deployment_specific) should be placed in the ./config/qc directory and all other [configuration files](https://github.com/rucool/rugliderqc/tree/master/example_configs) should be place in:
+[Deployment-specific configuration files](https://github.com/rucool/rugliderqc/tree/master/example_configs/deployment_specific) should be placed in the $HOME/deployments/YYYY/DEPLOYMENT_NAME/config/qc directory and all other [configuration files](https://github.com/rucool/rugliderqc/tree/master/example_configs) should be place in:
 
 	$HOME/qc/config/
 
