@@ -1,8 +1,8 @@
-The QC configuration files are maintained and updated in [example_configs](https://github.com/rucool/rugliderqc/tree/master/example_configs), but must be added to the correct location in the fileserver as specified below.
+The QC configuration files are maintained and updated in [example_configs](https://github.com/rucool/rugliderqc/tree/master/example_configs), but must be added to the correct location in the fileserver. All of the configuration files can be modified by the user as necessary to work for different glider datasets and regions.
 
-The [deployment specific](https://github.com/rucool/rugliderqc/tree/master/example_configs/deployment_specific) config files allow for adjusting the QC scripts for each deployment. Default files are generated in each deployment folder:
+The [deployment specific](https://github.com/rucool/rugliderqc/tree/master/example_configs/deployment_specific) config files allow for adjusting the QC scripts for each deployment.
 
-    /home/coolgroup/slocum/deployments/YYYY/DEPLOYMENT_NAME/config/qc
+    $HOME/deployments/YYYY/DEPLOYMENT_NAME/config/qc
 
 - [qctests.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/deployment_specific/qctests.yml): Change __*True*__ to __*False*__ for each test listed in the qctests.yml file to turn that test off for the deployment.
 
@@ -10,7 +10,7 @@ The [deployment specific](https://github.com/rucool/rugliderqc/tree/master/examp
 
 All other QC configuration files that are not deployment specific are located here:
 
-    /home/coolgroup/slocum/qc/config
+    $HOME/qc/config
 
 When these config files are updated in github the changes must be propagated to this directory.
 
@@ -25,3 +25,5 @@ When these config files are updated in github the changes must be propagated to 
 - [oxygen_variables.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/oxygen_variables.yml): Mapping of all possible Dissolved Oxygen variable names from different instruments to a standard set of variables names. Used in [check_science_variables.py](https://github.com/rucool/rugliderqc/blob/master/scripts/check_science_variables.py) to check for values of 0.000
 
 - [science_variables.txt](https://github.com/rucool/rugliderqc/blob/master/example_configs/science_variables.txt): List of possible science variable names. Used in [check_science_variables.py](https://github.com/rucool/rugliderqc/blob/master/scripts/check_science_variables.py) to check for files that don't contain science data.
+
+- [sciencevar_processing.yml](https://github.com/rucool/rugliderqc/blob/master/example_configs/sciencevar_processing.yml): Specifications for advanced science variable processing, such as dissolved oxygen in mg/L and pH calculations from raw variables.
